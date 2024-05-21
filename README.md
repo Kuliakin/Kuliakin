@@ -1,4 +1,4 @@
-# Vladislav Kuliakin ![Visitors](https://visitor-badge.glitch.me/badge?page_id=kulyakin) 
+# Vladislav Kuliakin ![Visitors](https://visitor-badge.glitch.me/badge?page_id=kuliakin) 
 
 > Hi, I am 29 year old frontend developer. I like web-development and especially JavaScript, and currently my main framework is React.
 ### Contacts
@@ -29,7 +29,7 @@
 
 ## My Github Statistics
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=kulyakin&count_private=true&show_icons=true&theme=nightowl&layout=compact" alt="kulyakin" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kulyakin&count_private=true&hide=tsql&langs_count=7&theme=nightowl&layout=compact" alt="kulyakin" /></p>
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=kuliakin&count_private=true&show_icons=true&theme=nightowl&layout=compact" alt="kuliakin" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuliakin&count_private=true&hide=tsql&langs_count=7&theme=nightowl&layout=compact" alt="kuliakin" /></p>
   
   
 
